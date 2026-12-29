@@ -1,4 +1,4 @@
-Conference Booking System
+# Conference Booking System – rezerwacja sal
 
 Opis projektu
 
