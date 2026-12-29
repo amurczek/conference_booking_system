@@ -57,3 +57,10 @@ Anastazja Marecka
 Uniwersytet SWPS – Psychologia i Informatyka
 
 Przedmiot: Projektowanie aplikacji webowych
+
+## Plan rozwoju aplikacji
+
+- Wyświetlanie listy sal konferencyjnych.
+- Filtrowanie sal według liczby uczestników.
+- Sprawdzanie dostępności sal.
+- Tworzenie i anulowanie rezerwacji.
