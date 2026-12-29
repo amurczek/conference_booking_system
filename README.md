@@ -1,4 +1,4 @@
-Conference Booking System
+# Conference Booking System – zarządzanie wydarzeniami
 
 Opis projektu
 
