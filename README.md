@@ -1,14 +1,14 @@
 # Conference Booking System – rezerwacja sal
 
-Opis projektu
+## Opis projektu
 
 Aplikacja webowa do zarządzania rezerwacjami sal konferencyjnych w hotelu, inspirowana doświadczeniem zawodowym w DoubleTree by Hilton Warsaw.
 
-Cel aplikacji
+## Cel aplikacji
 
 Usprawnienie procesu wyszukiwania sal konferencyjnych oraz zarządzania rezerwacjami wydarzeń.
 
-Planowane funkcjonalności
+## Planowane funkcjonalności
 
 Przeglądanie dostępnych sal konferencyjnych.
 
@@ -20,7 +20,7 @@ Tworzenie, edytowanie i anulowanie rezerwacji.
 
 Zarządzanie bazą klientów.
 
-Planowane modele
+## Planowane modele
 
 MeetingRoom – sala konferencyjna.
 
@@ -34,23 +34,13 @@ EventType – rodzaj wydarzenia.
 
 Equipment – wyposażenie.
 
-Technologie
+## Technologie
 
-Python
+- [Python](https://www.python.org/): język programowania
+- [Django](https://www.djangoproject.com/): framework webowy (**od labu 3**)
+- [git](https://git-scm.com/) i [GitHub](https://github.com/): kontrola wersji
 
-Django
-
-SQLite
-
-HTML
-
-CSS
-
-Tailwind CSS
-
-Git i GitHub
-
-Autorka
+## Autorka
 
 Anastazja Marecka
 
