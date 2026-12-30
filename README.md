@@ -54,3 +54,25 @@ Przedmiot: Projektowanie aplikacji webowych
 - Filtrowanie sal według liczby uczestników.
 - Sprawdzanie dostępności sal.
 - Tworzenie i anulowanie rezerwacji.
+
+## Uruchomienie projektu
+
+1. Utwórz środowisko wirtualne:
+   ```bash
+   python -m venv .venv
+   ```
+
+2. Aktywuj środowisko w terminalu CMD:
+   ```bash
+   .venv\Scripts\activate.bat
+   ```
+
+3. Zainstaluj wymagane biblioteki:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Uruchom program:
+   ```bash
+   python hello.py
+   ```
