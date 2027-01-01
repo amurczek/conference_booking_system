@@ -72,7 +72,21 @@ Przedmiot: Projektowanie aplikacji webowych
    pip install -r requirements.txt
    ```
 
-4. Uruchom program:
+4. Wykonaj migracje bazy danych:
    ```bash
-   python hello.py
+   python manage.py migrate
    ```
+
+5. Utwórz konto administratora:
+   ```bash
+   python manage.py createsuperuser
+   ```
+
+6. Uruchom serwer Django:
+   ```bash
+   python manage.py runserver
+   ```
+
+7. Otwórz aplikację w przeglądarce:
+   - Strona główna: http://127.0.0.1:8000/
+   - Panel administracyjny: http://127.0.0.1:8000/admin/
